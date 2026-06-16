@@ -1,0 +1,11 @@
+{
+  "name": "PlacementPilot",
+  "description": "Personalized college placement preparation, roadmap generation, skill tracking, aptitude practice, interview readiness, and career planning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
